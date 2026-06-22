@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img" aria-labelledby="title desc">
+  <title id="title">Transformer 结构图</title>
+  <desc id="desc">输入经过编码器，自回归输出经过解码器，二者通过交叉注意力连接。</desc>
+  <rect width="920" height="430" fill="#fffdf8"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#2f2a24">
+    <text x="460" y="42" text-anchor="middle" font-size="25" font-weight="700">Transformer</text>
+    <rect x="80" y="86" width="310" height="272" rx="8" fill="#f3ebdc" stroke="#cdbb9f" stroke-width="2"/>
+    <text x="235" y="120" text-anchor="middle" font-size="18" font-weight="700">Encoder × N</text>
+    <rect x="125" y="150" width="220" height="62" rx="6" fill="#dfe8dc" stroke="#9eb09a"/>
+    <text x="235" y="187" text-anchor="middle" font-size="16">Multi-Head Attention</text>
+    <rect x="125" y="244" width="220" height="62" rx="6" fill="#e3e9ed" stroke="#9bafbd"/>
+    <text x="235" y="281" text-anchor="middle" font-size="16">Feed Forward</text>
+    <rect x="530" y="86" width="310" height="272" rx="8" fill="#f3ebdc" stroke="#cdbb9f" stroke-width="2"/>
+    <text x="685" y="120" text-anchor="middle" font-size="18" font-weight="700">Decoder × N</text>
+    <rect x="575" y="144" width="220" height="52" rx="6" fill="#efe4d3" stroke="#cdbb9f"/>
+    <text x="685" y="176" text-anchor="middle" font-size="15">Masked Attention</text>
+    <rect x="575" y="216" width="220" height="52" rx="6" fill="#dfe8dc" stroke="#9eb09a"/>
+    <text x="685" y="248" text-anchor="middle" font-size="15">Cross Attention</text>
+    <rect x="575" y="288" width="220" height="52" rx="6" fill="#e3e9ed" stroke="#9bafbd"/>
+    <text x="685" y="320" text-anchor="middle" font-size="15">Feed Forward</text>
+    <path d="M390 242 C450 242 470 242 530 242" fill="none" stroke="#816744" stroke-width="3"/>
+    <path d="M518 234 L530 242 L518 250" fill="none" stroke="#816744" stroke-width="3"/>
+    <text x="460" y="224" text-anchor="middle" font-size="13" fill="#756b60">K, V</text>
+  </g>
+</svg>

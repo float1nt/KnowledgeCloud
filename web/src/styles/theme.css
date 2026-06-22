@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light;
+  --canvas: #f4f0e8;
+  --surface: #fffdf8;
+  --surface-quiet: #faf7f0;
+  --ink: #292722;
+  --muted: #746e64;
+  --line: #dfd7c9;
+  --line-strong: #c9b99f;
+  --accent: #795f3d;
+  --tag-bg: #eee4d4;
+  --tag-ink: #674f31;
+  --sage: #dce7da;
+  --sage-ink: #53664f;
+  --blue: #dfe8ed;
+  --blue-ink: #516878;
+  --gold: #efe3c8;
+  --gold-ink: #725d31;
+  --rose: #eadfda;
+  --rose-ink: #74594e;
+  --danger: #9b5548;
+  --shadow: 0 12px 30px rgba(64, 53, 38, 0.07);
+}

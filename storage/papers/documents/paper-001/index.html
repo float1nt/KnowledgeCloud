@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Attention Is All You Need：核心脉络</title>
+<style>
+:root{color-scheme:light;--bg:#f6f1e8;--paper:#fffdf8;--ink:#2f2a24;--muted:#756b60;--line:#e5dbc9;--accent:#816744;--soft:#f0e5d4;--sage:#dfe8dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.knowledge-document{max-width:880px;min-height:100vh;margin:0 auto;padding:48px 52px 72px;background:var(--paper)}.kicker{color:var(--accent);font-size:13px;font-weight:700}.document-title{margin:8px 0 12px;font-size:34px;line-height:1.2}.summary{color:var(--muted);font-size:17px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 34px}.tag{padding:3px 9px;border:1px solid var(--line);border-radius:7px;background:var(--soft);color:#684f30;font-size:12px}h2{margin-top:40px;padding-top:8px;color:#5e4b32;font-size:24px}h3{margin-top:26px;color:#5e4b32;font-size:19px}.callout{margin:24px 0;padding:16px 18px;border-left:3px solid #8fa48b;background:var(--sage)}blockquote{margin:24px 0;padding:14px 18px;border-left:3px solid var(--accent);background:#f3ebdc}.knowledge-figure{margin:30px 0}.knowledge-image{display:block;width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}figcaption{margin-top:9px;color:var(--muted);font-size:13px;text-align:center}table{width:100%;border-collapse:collapse;margin:24px 0}th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}th{background:var(--soft)}code{font-family:"SFMono-Regular",Consolas,monospace}@media(max-width:640px){.knowledge-document{padding:30px 22px 52px}.document-title{font-size:28px}}
+</style>
+</head>
+<body>
+<article class="knowledge-document">
+  <header>
+    <div class="kicker">论文整理 · 机器学习</div>
+    <h1 class="document-title">Attention Is All You Need：核心脉络</h1>
+    <p class="summary">Transformer 用纯注意力机制取代循环和卷积结构，让序列建模获得更强的并行能力。</p>
+    <div class="tags"><span class="tag">Transformer</span><span class="tag">Attention</span><span class="tag">NLP</span></div>
+  </header>
+  <main>
+    <h2 id="research-question">研究问题</h2>
+    <p>传统循环网络需要按时间步顺序计算，训练难以充分并行；长距离依赖也需要经过较长的信息路径。</p>
+    <div class="callout"><strong>核心问题：</strong>能否只依靠注意力机制完成序列到序列建模？</div>
+    <h2 id="architecture">模型结构</h2>
+    <figure class="knowledge-figure">
+      <img class="knowledge-image" src="./assets/architecture.svg" alt="Transformer 编码器与解码器结构示意图">
+      <figcaption>编码器与解码器都由注意力和前馈网络堆叠构成。</figcaption>
+    </figure>
+    <h3 id="self-attention">自注意力</h3>
+    <p>每个位置通过 Query、Key、Value 与序列中的其他位置建立联系，并使用缩放点积计算权重。</p>
+    <h3 id="multi-head">多头机制</h3>
+    <p>多个注意力头在不同表示子空间中并行学习关系，最后拼接并投影回模型维度。</p>
+    <h2 id="experiments">实验结论</h2>
+    <table><thead><tr><th>观察</th><th>意义</th></tr></thead><tbody><tr><td>训练可并行</td><td>显著提升硬件利用率</td></tr><tr><td>路径更短</td><td>更容易学习长距离关系</td></tr></tbody></table>
+    <h2 id="limitations">局限与启发</h2>
+    <p>标准注意力的计算和内存开销随序列长度平方增长，但它奠定了现代大模型的基础架构。</p>
+  </main>
+</article>
+</body>
+</html>

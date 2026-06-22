@@ -2,9 +2,52 @@
 
 KnowledgeCloud 是一个本地优先的个人知识归纳产品，用于管理论文整理、工作总结、技巧归纳和课程归纳等内容。
 
+## v0.1
+
+当前版本已经实现本地只读知识闭环：
+
+1. 极简首页和四个知识模块。
+2. 首页全局搜索与模块内标题、关键词搜索。
+3. HTML 文档卡片、独立阅读页、本地配图和目录跳转。
+4. Markdown 技巧卡片和详情页。
+5. Express 四层后端、JSON Repository、统一 API 响应和语义日志。
+
+## 本地运行
+
+环境要求：Node.js 20 或更高版本。
+
+安装依赖：
+
+```bash
+npm install
+```
+
+分别启动后端和前端：
+
+```bash
+npm run dev --workspace server
+npm run dev --workspace web
+```
+
+访问地址：
+
+```text
+前端: http://127.0.0.1:5173
+后端: http://127.0.0.1:3001
+```
+
+运行验证：
+
+```bash
+npm test
+npm run typecheck
+npm run build
+```
+
 ## 文档
 
 - [初版设计文档](docs/initial-design.md)
+- [v0.1 实施计划](docs/superpowers/plans/2026-06-22-v0.1-implementation.md)
 
 ## 内容添加规范
 

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "paper-001",
+    "title": "Attention Is All You Need：核心脉络",
+    "summary": "从问题、结构和实验三个层面整理 Transformer 论文。",
+    "keywords": ["Transformer", "Attention", "NLP"],
+    "authors": ["Ashish Vaswani 等"],
+    "source": "NeurIPS 2017",
+    "htmlPath": "storage/papers/documents/paper-001/index.html",
+    "assetDir": "storage/papers/documents/paper-001/assets",
+    "createdAt": "2026-06-22T06:00:00.000Z",
+    "updatedAt": "2026-06-22T06:00:00.000Z"
+  }
+]

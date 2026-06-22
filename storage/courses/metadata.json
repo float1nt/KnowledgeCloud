@@ -1,0 +1,12 @@
+[
+  {
+    "id": "course-001",
+    "title": "操作系统：进程与线程",
+    "summary": "归纳进程、线程、上下文切换和并发的基础概念。",
+    "keywords": ["操作系统", "进程", "线程"],
+    "htmlPath": "storage/courses/documents/course-001/index.html",
+    "assetDir": "storage/courses/documents/course-001/assets",
+    "createdAt": "2026-06-20T06:00:00.000Z",
+    "updatedAt": "2026-06-20T06:00:00.000Z"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "work-001",
+    "title": "知识库 v0.1 项目复盘",
+    "summary": "记录本地知识产品从需求收敛到最小闭环的决策。",
+    "keywords": ["项目复盘", "MVP", "工程实践"],
+    "htmlPath": "storage/work-summaries/documents/work-001/index.html",
+    "assetDir": "storage/work-summaries/documents/work-001/assets",
+    "createdAt": "2026-06-21T06:00:00.000Z",
+    "updatedAt": "2026-06-21T06:00:00.000Z"
+  }
+]
